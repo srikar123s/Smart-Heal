@@ -1,0 +1,11 @@
+*.pt
+*.pkl
+tests/
+scripts/
+requirements-dev.txt
+requirements-local-tested.txt
+.venv/
+__pycache__/
+node_modules/
+dist/
+.env*

@@ -1,0 +1,12 @@
+{
+  "source_sha256": {
+    "disease3_model.pt": "b869f85c16ec2b0beeb938ca7af456bc6d860e0c0dffc8034e80a139b884e056",
+    "tokenizer (1).pkl": "90626c83405d74d8a7957a7627d200ca82fb56df692caf3a7ecad323d69db59c",
+    "label_encoder (1).pkl": "330c0bf0bd7367d73608d47c76357fa01f54f02b902c889c187eaa14320cec11"
+  },
+  "vocabulary_size": 7426,
+  "classes": 1870,
+  "sequence_length": 30,
+  "parameters": 665678,
+  "inference_contract": "original singleton inference; sequence-first encoder receives batch-first-shaped tensor"
+}

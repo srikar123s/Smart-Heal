@@ -1,0 +1,4 @@
+-r requirements-local-tested.txt
+# Only needed for offline export and parity checks in the tested Python 3.10 environment.
+# Never bundled by Vercel.
+torch==2.9.1

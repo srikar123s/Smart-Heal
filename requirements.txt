@@ -1,10 +1,8 @@
-streamlit
-torch
-torchvision
-torchaudio
-numpy
-pandas
-scikit-learn
-nltk
-groq
-python-dotenv
+# Production Python dependencies (CPython 3.14; no PyTorch/pickle runtime).
+fastapi==0.168.5
+pydantic==2.14.4
+numpy==2.5.5
+nltk==3.9.4
+httpx==0.29.0
+uvicorn==0.58.0
+python-dotenv==1.2.4
